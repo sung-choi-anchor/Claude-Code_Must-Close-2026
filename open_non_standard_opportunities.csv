@@ -1,0 +1,214 @@
+"Opportunity Name","Record Type","Account Name","Account Owner","Opportunity Owner","Y1 Expected Revenue","Y1 AUC","Y1 Estimated Trading Volume"
+"Quay Cove  1/31/2027 - $210K - New Business","A1 Brokerage","Quay Cove","Aaron Thian","Aaron Thian",209600,100000000,12000000
+"STS Digital  1/31/2027 - $200K - New Business","A1 Brokerage","STS Digital","Naghma Sadeque","Naghma Sadeque",200000,0,250000000
+"Polychain Capital LP  3/31/2027 - $160K - New Business","A1 Brokerage","Polychain Capital LP","Camille Cordero","Camille Cordero",160000,0,200000000
+"Flying Otter Inc.  3/31/2027 - $96K - New Business","A1 Brokerage","Flying Otter Inc.","Rita Chan","Eric Ln",96000,0,120000000
+"Digital Wealth Management  12/31/2026 - $80K - Add-On Business","A1 Brokerage","Digital Wealth Management","Kyle Clark","Kyle Clark",80000,0,100000000
+"Plasma Foundation  1/29/2027 - $60K - Add-On Business","A1 Brokerage","Plasma Foundation","Dario Pugliano","Dario Pugliano",60000,0,75000000
+"Indodax  12/31/2026 - $48K - New Business","A1 Brokerage","Indodax","Aaron Thian","Aaron Thian",48000,0,60000000
+"XFX Capital  12/31/2026 - $42K - Add-On Business","A1 Brokerage","XFX Capital","Kyle Clark","Kyle Clark",42000,0,0
+"USBC, Inc.  3/31/2027 - $40K - New Business","A1 Brokerage","USBC, Inc.","Ryan Porter","Ryan Porter",40000,0,50000000
+"North Island Ventures Fund I, LP  3/31/2027 - $24K - Add-On Business","A1 Brokerage","North Island Ventures Fund I, LP","Amar Vanmali","Amar Vanmali",24000,10000000,5000000
+"BitSo (The Badger Technology Company Lim  8/31/2026 - $20K - New Business","A1 Brokerage","BitSo (The Badger Technology Company Limited)","Monica Ramirez de Arellano","Monica Ramirez de Arellano",20000,10000000,0
+"Parataxis Absolute Return Fund LP  2/26/2027 - $16K - Add-On Business","A1 Brokerage","Parataxis Absolute Return Fund LP","Marcus Javier","Marcus Javier",16000,0,20000000
+"Youyu Global Limited  2/2/2027 - $16K - New Business","A1 Brokerage","Youyu Global Limited","Michael Pennella","Michael Pennella",16000,0,20000000
+"Caladan  12/31/2026 - $10K - New Business","A1 Brokerage","Caladan","Naghma Sadeque","Naghma Sadeque",10000,5000000,0
+"XREX  12/31/2026 - $10K - New Business","A1 Brokerage","XREX","Aaron Thian","Aaron Thian",9600,0,12000000
+"Monad Foundation  1/31/2027 - $8K - Add-On Business","A1 Brokerage","Monad Foundation","Ezra Chairez","Ezra Chairez",8000,0,10000000
+"Layer3  1/29/2027 - $8K - Add-On Business","A1 Brokerage","Layer3","Dario Pugliano","Dario Pugliano",8000,0,10000000
+"Greenfield Ventures Limited  1/15/2027 - $4K - New Business","A1 Brokerage","Greenfield Ventures Limited","Sara Finnegan","Sara Finnegan",4000,0,5000000
+"Hansa Capital Pty Ltd  8/1/2027 - $4K - Add-On Business","A1 Brokerage","Hansa Capital Pty Ltd","Dario Pugliano","Dario Pugliano",4000,0,5000000
+"Betur, Inc.  1/31/2027 - $4K - New Business","A1 Brokerage","Betur, Inc.","Aaron Thian","Aaron Thian",4000,0,5000000
+"Spartan Strategies AG  6/30/2027 - $4K - New Business","A1 Brokerage","Spartan Strategies AG","Nicolas Bucspun","Nicolas Bucspun",4000,0,5000000
+"Systemic Ventures  9/30/2027 - $4K - New Business","A1 Brokerage","Systemic Ventures","Sara Finnegan","Sara Finnegan",4000,0,5000000
+"Gregory Church Irrevocable Trust  3/15/2027 - $800 - New Business","A1 Brokerage","Gregory Church Irrevocable Trust","Sara Finnegan","Sara Finnegan",800,0,1000000
+"Transak  2/15/2027 - $800 - New Business","A1 Brokerage","Transak","Jack Rosenthal","Jack Rosenthal",800,0,1000000
+"Amalgamated Token Services Inc.  3/31/2027 - $800 - New Business","A1 Brokerage","Amalgamated Token Services Inc.","Chiara Calov","Chiara Calov",800,0,1000000
+"Scroll (SG)  12/31/2026 - $800 - New Business","A1 Brokerage","Scroll (SG)","Ezra Chairez","Dario Pugliano",800,0,1000000
+"Trafigura  1/12/2027 - $0 - New Business","A1 Brokerage","Trafigura","Frank Reiman","Frank Reiman",0,0,0
+"sfox  3/31/2027 - $0 - New Business","A1 Brokerage","sfox","Emanuele Rossi","Noah Goebel",0,0,0
+"Weiss Asset Management  12/31/2026 - $0 - New Business","A1 Brokerage","Weiss Asset Management","Ryan Porter","Ryan Porter",0,0,0
+"Hyla Fund Management Llc  12/31/2026 - $0 - New Business","A1 Brokerage","Hyla Fund Management Llc","Michael Pennella","Michael Pennella",0,0,0
+"R3 Holdco LLC  9/30/2026 - $0 - Add-On Business","A1 Brokerage","R3 Holdco LLC","Ryan Brown","Ryan Brown",0,0,0
+"Stellar Development Foundation  4/16/2027 - $0 - Add-On Business","A1 Brokerage","Stellar Development Foundation","Ryan Brown","Ryan Brown",0,0,0
+"Dragonfly Digital Management, Llc  12/31/2026 - $0 - New Business","A1 Brokerage","Dragonfly Digital Management, Llc","Ryan Porter","Ryan Porter",0,0,0
+"Bank of America  6/20/2027 - $7M - New Business","Master","Bank of America","Britton Wyckoff","Julian Pierce",7176000,3100000000,1220000000
+"ZAMA Switzerland AG  12/31/2026 - $2M - New Business","Master","ZAMA Switzerland AG","Ryan Brown","Ryan Brown",2000000,0,0
+"Banking Circle S.A.  3/31/2027 - $900K - New Business","Master","Banking Circle S.A.","Kyle Clark","Kyle Clark",900000,0,0
+"Tradier  3/31/2027 - $600K - New Business","Master","Tradier","Emanuele Rossi","Emanuele Rossi",600000,0,0
+"CWCX Family Office  3/31/2026 - $560K - New Business","Master","CWCX Family Office","Pierce Hourihane","Pierce Hourihane",560000,200000000,200000000
+"Hivemind  3/31/2027 - $510K - New Business","Master","Hivemind","Chris Nabboud","Ryan Porter",510000,100000000,0
+"United Stables Limited  3/31/2027 - $400K - New Business","Master","United Stables Limited","Eric Ln","Eric Ln",400000,200000000,0
+"Universal DeFi LLC  2/1/2027 - $360K - New Business","Master","Universal DeFi LLC","Jack Rosenthal","Jack Rosenthal",360000,100000000,10000000
+"OpenFX  1/20/2027 - $360K - New Business","Master","OpenFX","Jack Rosenthal","Jack Rosenthal",360000,100000000,100000000
+"Evernorth Holdings Inc.  1/31/2027 - $320K - New Business","Master","Evernorth Holdings Inc.","Julian Pierce","Julian Pierce",320000,100000000,150000000
+"Zero Hash  3/30/2027 - $300K - New Business","Master","Zero Hash","Chris Nabboud","Chris Nabboud",300000,150000000,0
+"CI Global Asset Management  3/31/2027 - $280K - New Business","Master","CI Global Asset Management","Bryan Chong","Bryan Chong",280000,100000000,100000000
+"PT Tennet Depository Indonesia  3/31/2027 - $280K - New Business","Master","PT Tennet Depository Indonesia","Aaron Thian","Aaron Thian",280000,100000000,100000000
+"Bridge Ventures  1/31/2027 - $240K - New Business","Master","Bridge Ventures","Charlie Lobsenz","Charlie Lobsenz",240000,0,0
+"Janney Montgomery Scott LLC  6/30/2027 - $225K - New Business","Master","Janney Montgomery Scott LLC","Emanuele Rossi","Emanuele Rossi",225000,100000000,10000000
+"Quay Cove  1/31/2027 - $210K - New Business","Master","Quay Cove","Aaron Thian","Aaron Thian",209600,100000000,12000000
+"Semina Innovation Management Company  1/15/2027 - $202K - New Business","Master","Semina Innovation Management Company","Chris Nabboud","Chris Nabboud",202000,100000000,2500000
+"Darklight Capital, LLC  12/31/2026 - $202K -","Master","Darklight Capital, LLC","Bryan Chong","Salesforce Admin",201500,0,0
+"Evolve ETF's  3/31/2027 - $200K - New Business","Master","Evolve ETF's","Bryan Chong","Bryan Chong",200000,100000000,100000000
+"Coinbase Global, Inc.  1/15/2027 - $200K -","Master","Coinbase Global, Inc.","Chris Nabboud","Chris Nabboud",200000,100000000,0
+"Invesco, Llc  3/31/2026 - $25K - New Business","Master","Invesco, Llc","Ryan Taggart","Ryan Taggart",200000,100000000,100000000
+"CAP Labs  12/31/2026 - $180K -","Master","CAP Labs","Danny Gattas","Danny Gattas",180000,0,0
+"One Zero Bank  12/31/2026 - $180K - New Business","Master","One Zero Bank","Kyle Clark","Kyle Clark",180000,50000000,50000000
+"Ault Capital Group, Inc., a Nevada C Cor  2/1/2027 - $180K - New Business","Master","Ault Capital Group, Inc., a Nevada C Corp","Jack Rosenthal","Jack Rosenthal",180000,50000000,0
+"Ripio (OTCIS)  1/31/2027 - $150K - New Business","Master","Ripio (OTCIS)","Naghma Sadeque","Naghma Sadeque",150000,0,0
+"Truist Wealth Management  3/31/2027 - $140K - New Business","Master","Truist Wealth Management","Britton Wyckoff","Britton Wyckoff",140000,50000000,50000000
+"Marex Tri-party 12/31/2026 - $140K - New Business","Master","Marex","Ryan Porter","Ryan Porter",140000,50000000,50000000
+"Kalshi  12/31/2026 - $140K - New Business","Master","Kalshi","Drew Magiera","Drew Magiera",140000,50000000,50000000
+"LayerZero  12/18/2026 - $140K - New Business","Master","LayerZero","Ezra Chairez","Ezra Chairez",140000,70000000,0
+"Betur, Inc.  1/31/2027 - $136K - New Business","Master","Betur, Inc.","Aaron Thian","Aaron Thian",136000,20000000,120000000
+"Trafigura  1/12/2027 - $120K - New Business","Master","Trafigura","Frank Reiman","Frank Reiman",120000,0,100000000
+"Trafigura  12/31/2026 - $120K - New Business","Master","Trafigura","Frank Reiman","Frank Reiman",120000,0,100000000
+"RAM Payment, LLC  12/31/2026 - $120K - New Business","Master","RAM Payment, LLC","Kyle Clark","Kyle Clark",120000,25000000,25000000
+"MNEE App LLC  12/31/2027 - $120K - New Business","Master","MNEE App LLC","Frank Reiman","Frank Reiman",120000,0,0
+"Qube Research & Technologies Limited  12/31/2026 - $120K - New Business","Master","Qube Research & Technologies Limited","Jack Rosenthal","Jack Rosenthal",120000,0,0
+"Clear Junction  1/31/2027 - $120K - New Business","Master","Clear Junction","Naghma Sadeque","Naghma Sadeque",120000,0,0
+"Xapo Bank  9/1/2027 - $120K - New Business","Master","Xapo Bank","Monica Ramirez de Arellano","Monica Ramirez de Arellano",120000,0,0
+"Zand Bank  7/31/2027 - $120K - New Business","Master","Zand Bank","Monica Ramirez de Arellano","Monica Ramirez de Arellano",120000,10000000,10000000
+"XREX  12/31/2026 - $116K - New Business","Master","XREX","Aaron Thian","Aaron Thian",116000,10000000,120000000
+"QR Capital  3/1/2027 - $116K - New Business","Master","QR Capital","Chris Hunt","Chris Hunt",116000,50000000,20000000
+"Blackrock Advisors, Llc ETF 6/30/2026 - $100K - New Business","Master","Blackrock Advisors, Llc","Britton Wyckoff","Matthew Zablotny",100000,50000000,50000000
+"JP Morgan  2/28/2027 - $100K - Add-On Business","Master","JP Morgan","Britton Wyckoff","Chris Nabboud",100000,50000000,0
+"Block Yield Investment Fund  6/30/2027 - $100K - New Business","Master","Block Yield Investment Fund","Emanuele Rossi","Emanuele Rossi",100000,50000000,0
+"Bolts Capital  1/15/2027 - $100K - New Business","Master","Bolts Capital","Sara Finnegan","Sara Finnegan",100000,50000000,0
+"Itau Unibanco S.A  11/30/2027 - $100K - New Business","Master","Itau Unibanco S.A","Monica Ramirez de Arellano","Monica Ramirez de Arellano",100000,50000000,0
+"STS Digital  12/31/2026 - $90K - New Business","Master","STS Digital","Naghma Sadeque","Naghma Sadeque",90000,0,0
+"Indodax  3/31/2027 - $88K - New Business","Master","Indodax","Aaron Thian","Aaron Thian",88000,20000000,60000000
+"Ground, Inc.  1/15/2027 - $84K - New Business","Master","Ground, Inc.","Jack Rosenthal","Jack Rosenthal",84000,0,0
+"Digital Wealth Partners  12/31/2026 - $84K - Add-On Business","Master","Digital Wealth Partners","Raheel Haider","Raheel Haider",84000,0,0
+"Flow Traders B.V.  1/31/2027 - $80K - New Business","Master","Flow Traders B.V.","Naghma Sadeque","Naghma Sadeque",80000,0,100000000
+"Genifi  3/3/2027 - $72K - New Business","Master","Genifi","Jack Rosenthal","Jack Rosenthal",72000,0,0
+"Daylight  10/31/2026 - $72K - New Business","Master","Daylight","Ryan Brown","Ryan Brown",72000,0,0
+"Strive Asset Management Cantor Borrower 1/15/2027 - $70K - New Business","Master","Strive Asset Management","Chris Nabboud","Chris Nabboud",70000,25000000,25000000
+"Lantern Capital  2/15/2027 - $60K - New Business","Master","Lantern Capital","Sara Finnegan","Sara Finnegan",60000,30000000,0
+"Uniform Labs  1/22/2027 - $60K - New Business","Master","Uniform Labs","Ryan Brown","Ryan Brown",60000,30000000,0
+"Koval  2/15/2027 - $60K - New Business","Master","Koval","Sara Finnegan","Sara Finnegan",60000,30000000,0
+"Transak  2/15/2027 - $60K - New Business","Master","Transak","Jack Rosenthal","Jack Rosenthal",60000,10000000,0
+"Xapo VASP  9/1/2027 - $60K - New Business","Master","Xapo VASP","Monica Ramirez de Arellano","Monica Ramirez de Arellano",60000,0,0
+"Amber Group Ventures  1/15/2027 - $60K - New Business","Master","Amber Group Ventures","Sara Finnegan","Sara Finnegan",60000,30000000,0
+"BitSo (The Badger Technology Company Lim  8/31/2026 - $60K - New Business","Master","BitSo (The Badger Technology Company Limited)","Monica Ramirez de Arellano","Monica Ramirez de Arellano",60000,10000000,0
+"Measured Wealth  6/30/2027 - $54K - New Business","Master","Measured Wealth","Emanuele Rossi","Emanuele Rossi",54000,25000000,5000000
+"Curi Capital LLC  3/31/2027 - $54K - New Business","Master","Curi Capital LLC","Emanuele Rossi","Emanuele Rossi",54000,25000000,5000000
+"Systemic Ventures  2/15/2027 - $50K - New Business","Master","Systemic Ventures","Sara Finnegan","Sara Finnegan",50000,25000000,0
+"RAAC (Regnum Aurum Acquisition Corp.)  1/31/2027 - $50K - New Business","Master","RAAC (Regnum Aurum Acquisition Corp.)","Ezra Chairez","Ezra Chairez",50000,25000000,0
+"Covenant  10/31/2026 - $50K - New Business","Master","Covenant","Dario Pugliano","Dario Pugliano",50000,25000000,0
+"Stonex Financial Inc.  5/1/2027 - $50K - New Business","Master","Stonex Financial Inc.","Jack Rosenthal","Jack Rosenthal",50000,25000000,0
+"Ramp Business Corporation  7/30/2027 - $48K - New Business","Master","Ramp Business Corporation","Jack Rosenthal","Jack Rosenthal",48000,0,0
+"Coinflow  2/1/2027 - $48K - New Business","Master","Coinflow","Jack Rosenthal","Jack Rosenthal",48000,10000000,0
+"Hyla Fund Management Llc  12/31/2026 - $48K - Add-On Business","Master","Hyla Fund Management Llc","Michael Pennella","Michael Pennella",48000,10000000,0
+"Caladan  12/31/2026 - $48K - New Business","Master","Caladan","Naghma Sadeque","Naghma Sadeque",48000,0,0
+"NxTreasury  3/31/2027 - $42K - New Business","Master","NxTreasury","Emanuele Rossi","Emanuele Rossi",42000,5000000,10000000
+"First National Bank of Mount Dora  11/30/2026 - $42K - New Business","Master","First National Bank of Mount Dora","Emanuele Rossi","Emanuele Rossi",42000,5000000,5000000
+"Ethereal Ventures  1/15/2027 - $40K - New Business","Master","Ethereal Ventures","Sara Finnegan","Sara Finnegan",40000,20000000,0
+"Nebula Systems Corporation  10/31/2026 - $40K - New Business","Master","Nebula Systems Corporation","Dario Pugliano","Dario Pugliano",40000,20000000,0
+"GR Research SEZC (Granite River)  9/30/2027 - $40K - New Business","Master","GR Research SEZC (Granite River)","Sara Finnegan","Sara Finnegan",40000,20000000,0
+"CMS Holdings, LLC CMS Holdings New Business 1/15/2027 - $40K - New Business","Master","CMS Holdings, LLC","Sara Finnegan","Sara Finnegan",40000,20000000,0
+"Foxbit  3/3/2027 - $40K - New Business","Master","Foxbit","Jack Rosenthal","Jack Rosenthal",40000,20000000,0
+"DUNI (Uniswap DUNA)  12/31/2026 - $40K - New Business","Master","DUNI (Uniswap DUNA)","Dario Pugliano","Dario Pugliano",40000,20000000,0
+"Cavanaugh Revocable Trust dated Septembe  2/15/2027 - $40K - New Business","Master","Cavanaugh Revocable Trust dated September 15, 2023","Sara Finnegan","Sara Finnegan",40000,20000000,0
+"Birch Hill Digital Asset Management  1/15/2027 - $36K - New Business","Master","Birch Hill Digital Asset Management","Sara Finnegan","Sara Finnegan",36000,10000000,0
+"OwlTing USA Inc.  2/15/2027 - $36K - New Business","Master","OwlTing USA Inc.","Charlie Lobsenz","Charlie Lobsenz",36000,0,0
+"RocketPool  11/30/2026 - $36K - New Business","Master","RocketPool","Ryan Brown","Ryan Brown",36000,0,0
+"Robert Sagurton Individual Account  1/29/2027 - $36K - New Business","Master","Robert Sagurton Individual Account","Ryan Brown","Ryan Brown",36000,5000000,0
+"Digital Wealth Advisors  3/31/2026 - $36K - New Business","Master","Digital Wealth Advisors","Emanuele Rossi","Emanuele Rossi",36000,0,0
+"DogeOS  1/31/2027 - $36K - New Business","Master","DogeOS","Ezra Chairez","Ezra Chairez",36000,2000000,0
+"El Ventures LLC  12/16/2026 - $30K - New Business","Master","El Ventures LLC","Kyle Clark","Kyle Clark",30000,0,0
+"Founders Fund Llc  2/15/2027 - $30K - New Business","Master","Founders Fund Llc","Sara Finnegan","Sara Finnegan",30000,15000000,0
+"Flowdesk  12/31/2026 - $30K - New Business","Master","Flowdesk","Naghma Sadeque","Naghma Sadeque",30000,0,25000000
+"Avanor Labs, Inc.  1/10/2027 - $30K - New Business","Master","Avanor Labs, Inc.","Michael Pennella","Michael Pennella",30000,0,0
+"BTG Pactual  6/30/2027 - $28K - New Business","Master","BTG Pactual","Monica Ramirez de Arellano","Monica Ramirez de Arellano",28000,10000000,10000000
+"Mischief  7/1/2026 - $25K - New Business","Master","Mischief","Julian Pierce","Julian Pierce",25200,0,0
+"Ellipsis Labs  2/26/2027 - $25K - New Business","Master","Ellipsis Labs","Ryan Brown","Ryan Brown",25200,10000000,0
+"Hemi Protocol  10/31/2026 - $25K - New Business","Master","Hemi Protocol","Dario Pugliano","Dario Pugliano",25200,0,0
+"EDXM  3/31/2027 - $25K - New Business","Master","EDXM","Aaron Thian","Aaron Thian",25200,0,0
+"Rift Exchange  9/30/2026 - $25K - New Business","Master","Rift Exchange","Chase Russell","Chase Russell",25200,0,0
+"O1Labs  10/31/2026 - $25K - New Business","Master","O1Labs","Dario Pugliano","Dario Pugliano",25200,0,0
+"Chronicle Protocol  11/27/2026 - $25K - New Business","Master","Chronicle Protocol","Ryan Brown","Ryan Brown",25200,12000000,0
+"Intrinsic Capital  1/1/2027 - $25K - New Business","Master","Intrinsic Capital","Sara Finnegan","Sara Finnegan",25200,5000000,0
+"B3  3/24/2027 - $25K - New Business","Master","B3","Emanuele Rossi","Frank Reiman",25200,0,0
+"Alfred Pay  1/31/2027 - $25K - New Business","Master","Alfred Pay","Charlie Lobsenz","Charlie Lobsenz",25200,0,0
+"Gen Labs  10/31/2026 - $25K - New Business","Master","Gen Labs","Chase Russell","Chase Russell",25200,0,0
+"Academy Securities Inc.  3/31/2027 - $25K - New Business","Master","Academy Securities Inc.","Bryan Chong","Bryan Chong",25200,0,0
+"Zoth  12/18/2026 - $25K - New Business","Master","Zoth","Salesforce Admin","Ryan Brown",25200,0,0
+"AssetDash  11/3/2026 - $25K - New Business","Master","AssetDash","Ryan Brown","Ryan Brown",25200,0,0
+"OnRe Finance  2/28/2027 - $25K - New Business","Master","OnRe Finance","Marcia Blacken","Marcia Blacken",25200,5000000,0
+"Rialo  3/31/2027 - $25K - New Business","Master","Rialo","Ezra Chairez","Ezra Chairez",25200,1000000,0
+"Champagne Labs Ltd.  11/27/2026 - $25K - New Business","Master","Champagne Labs Ltd.","Ryan Brown","Ryan Brown",25200,10000000,0
+"Sologenic  6/30/2026 - $25K - New Business","Master","Sologenic","Emanuele Rossi","Emanuele Rossi",25200,0,0
+"The Vanguard Fintech Ventures, LLC  8/9/2027 - $25K - New Business","Master","The Vanguard Fintech Ventures, LLC","Matthew Zablotny","Matthew Zablotny",25200,0,0
+"XSY Foundation  2/26/2027 - $25K - New Business","Master","XSY Foundation","Ryan Brown","Ryan Brown",25200,0,0
+"CME  4/3/2027 - $25K - New Business","Master","CME","Jack Rosenthal","Jack Rosenthal",25200,0,0
+"Sierra Research (Bullet protocol)  12/31/2026 - $25K - New Business","Master","Sierra Research (Bullet protocol)","Ryan Brown","Ryan Brown",25200,10000000,0
+"Hyperscale Data  2/1/2027 - $25K - New Business","Master","Hyperscale Data","Kyle Clark","Jack Rosenthal",25200,0,0
+"Oobit  12/31/2026 - $25K - New Business","Master","Oobit","Salesforce Admin","Ryan Taggart",25200,0,0
+"BBR Partners, LLC  1/30/2026 - $25K - New Business","Master","BBR Partners, LLC","Emanuele Rossi","Emanuele Rossi",25200,0,0
+"Anagram Master LP  12/31/2026 - $25K - New Business","Master","Anagram Master LP","Dario Pugliano","Dario Pugliano",25200,0,0
+"Griffin Gaming Partners  12/31/2026 - $25K - New Business","Master","Griffin Gaming Partners","Jack Rosenthal","Salesforce Admin",25200,2000000,0
+"Trivelta  9/30/2026 - $25K - New Business","Master","Trivelta","Ryan Taggart","Ryan Taggart",25200,0,0
+"Astarizon Investments  3/31/2027 - $25K - New Business","Master","Astarizon Investments","Noah Goebel","Noah Goebel",25200,0,0
+"Littlefield Ventures Inc  1/31/2027 - $25K - New Business","Master","Littlefield Ventures Inc","Marcia Blacken","Marcia Blacken",25200,10000000,0
+"Animoca Brands (Ventures)  3/30/2027 - $25K - New Business","Master","Animoca Brands (Ventures)","Rita Chan","Eric Ln",25200,0,0
+"Nomad Global  5/1/2027 - $25K - New Business","Master","Nomad Global","Jack Rosenthal","Jack Rosenthal",25200,0,0
+"Sorella Labs  10/31/2026 - $25K - New Business","Master","Sorella Labs","Ryan Brown","Ryan Brown",25200,9750000,0
+"Spicenet  3/31/2026 - $25K - New Business","Master","Spicenet","Chase Russell","Salesforce Admin",25200,3400000,0
+"Zero Hash  3/23/2027 - $25K - New Business","Master","Zero Hash","Chris Nabboud","Jack Rosenthal",25200,0,0
+"ICE  3/15/2027 - $25K - New Business","Master","ICE","Jack Rosenthal","Jack Rosenthal",25200,0,0
+"Cleanspark  3/31/2027 - $25K - New Business","Master","Cleanspark","Chris Nabboud","Chris Nabboud",25200,0,0
+"Strong Tower Wealth  10/29/2026 - $24K - New Business","Master","Strong Tower Wealth","Emanuele Rossi","Emanuele Rossi",24000,10000000,5000000
+"Savvi Financial LLC  3/31/2027 - $24K - New Business","Master","Savvi Financial LLC","Emanuele Rossi","Emanuele Rossi",24000,10000000,5000000
+"Outwing Private Wealth  12/31/2026 - $24K - New Business","Master","Outwing Private Wealth","Emanuele Rossi","Emanuele Rossi",24000,10000000,5000000
+"Protocol VC LLC Protocol VC 12/31/2027 - $24K - New Business","Master","Protocol VC LLC","Ryan Porter","Ryan Porter",24000,10000000,150000
+"Keebeck Wealth Management  12/31/2026 - $24K - New Business","Master","Keebeck Wealth Management","Emanuele Rossi","Emanuele Rossi",24000,10000000,5000000
+"Parataxis Holdings LLC & Galaxy Digital   1/31/2027 - $20K - Add-On Business","Master","Parataxis Holdings LLC & Galaxy Digital LLC - ACA","Naghma Sadeque","Naghma Sadeque",20040,10000000,0
+"Northstar Digital (HK) Limited  3/28/2027 - $20K - New Business","Master","Northstar Digital (HK) Limited","Aaron Thian","Eric Ln",20000,10000000,0
+"Vanlog Holdings C (HK) Limited  1/31/2027 - $20K - New Business","Master","Vanlog Holdings C (HK) Limited","Aaron Thian","Aaron Thian",20000,10000000,0
+"GCL Energy Technology Co., Ltd.  1/31/2027 - $20K - New Business","Master","GCL Energy Technology Co., Ltd.","Aaron Thian","Aaron Thian",20000,10000000,0
+"Aleo Network Foundation  3/31/2027 - $20K - New Business","Master","Aleo Network Foundation","Dario Pugliano","Dario Pugliano",20000,10000000,0
+"Blockus  10/31/2026 - $20K - New Business","Master","Blockus","Dario Pugliano","Dario Pugliano",20000,10000000,0
+"Frec  3/31/2027 - $18K - New Business","Master","Frec","Emanuele Rossi","Emanuele Rossi",18000,5000000,10000000
+"StarX Capital Markets  12/31/2026 - $18K - New Business","Master","StarX Capital Markets","Aaron Thian","Aaron Thian",18000,5000000,0
+"57Blocks Capital  2/15/2027 - $18K - New Business","Master","57Blocks Capital","Sara Finnegan","Sara Finnegan",18000,2000000,0
+"Gemini & Offchain Labs, Inc. - ACA  1/31/2027 - $10K - New Business","Master","Gemini & Offchain Labs, Inc. - ACA","Naghma Sadeque","Naghma Sadeque",10000,5000000,0
+"Gregory Church Irrevocable Trust  3/15/2027 - $10K - New Business","Master","Gregory Church Irrevocable Trust","Sara Finnegan","Sara Finnegan",10000,5000000,0
+"Wintermute Asia Pte. Ltd. & Offchain Lab  1/31/2027 - $10K - Add-On Business","Master","Wintermute Asia Pte. Ltd. & Offchain Labs, Inc. - ACA","Naghma Sadeque","Naghma Sadeque",10000,5000000,0
+"Amalgamated Token Services Inc.  3/1/2027 - $7K - New Business","Master","Amalgamated Token Services Inc.","Chiara Calov","Chiara Calov",7200,1000000,0
+"Osaic Wealth, Inc.  12/31/2027 - $6K - New Business","Master","Osaic Wealth, Inc.","Frank Reiman","Frank Reiman",6040,3000000,50000
+"Lukas Total Wealth  12/31/2026 - $3K - New Business","Master","Lukas Total Wealth","Emanuele Rossi","Emanuele Rossi",3080,1400000,350000
+"Crescent Advisory LLC  10/15/2026 - $3K - New Business","Master","Crescent Advisory LLC","Emanuele Rossi","Emanuele Rossi",2800,1000000,1000000
+"Ava Labs  3/27/2026 - $0 - Add-On Business","Master","Ava Labs","Ryan Brown","Marcus Javier",0,0,0
+"Chirag Budhdeo  1/29/2027 - $0 - New Business","Master","Chirag Budhdeo","Chiara Calov","Chiara Calov",0,0,0
+"ProCap BTC LLC  12/31/2026 - $0 - Add-On Business","Master","ProCap BTC LLC","Ryan Porter","Ryan Porter",0,0,0
+"Defiance Digital Assets, LLC  9/30/2027 - $0 - New Business","Master","Defiance Digital Assets, LLC","Frank Reiman","Frank Reiman",0,0,0
+"Singapore Gulf Bank (SGB)  12/31/2027 - $0 - New Business","Master","Singapore Gulf Bank (SGB)","Eric Ln","Eric Ln",0,0,0
+"Quip Network  1/29/2027 - $0 - New Business","Master","Quip Network","Ryan Brown","Ryan Brown",0,0,0
+"RISE Chain  3/19/2027 - $0 - New Business","Master","RISE Chain","Ryan Brown","Ryan Brown",0,0,0
+"Supernormal Foundation | Thesis  1/31/2027 - $0 - New Business","Master","Supernormal Foundation | Thesis","Ezra Chairez","Ezra Chairez",0,0,0
+"Energon Entertainment LLC  12/31/2026 - $0 - Add-On Business","Master","Energon Entertainment LLC","Salesforce Admin","Ryan Porter",0,0,0
+"Streamex Corp  2/26/2027 - $0 - Add-On Business","Master","Streamex Corp","Ryan Brown","Ryan Brown",0,0,0
+"Vast Bank  2/27/2026 - $0 -","Master","Vast Bank","Ryan Porter","AJ Macey",0,0,0
+"EV3 Ventures LLC  10/21/2027 - $60K - Renewal","Porto","EV3 Ventures LLC","Chris Nabboud","Chris Nabboud",60000,0,0
+"Darika  11/27/2026 - $30K - Renewal","Porto","Darika","Ryan Brown","Ryan Brown",30000,0,0
+"StarkNet Foundation  12/21/2026 - $20K - Renewal","Porto","StarkNet Foundation","Dario Pugliano","Dario Pugliano",20004,0,0
+"Worldcoin (Tools for Humanity)  4/22/2026 - $20K - Renewal","Porto","Worldcoin (Tools for Humanity)","Dario Pugliano","Carlyle Scott",19992,0,0
+"Yuan Han Li Individual Account  8/30/2027 - $20K - Renewal","Porto","Yuan Han Li Individual Account","Camille Cordero","Camille Cordero",19992,0,0
+"Blockchain Capital, LLC  12/31/2026 - $20K - Renewal","Porto","Blockchain Capital, LLC","Camille Cordero","Camille Cordero",19992,0,0
+"Finchain Consulting LLC  1/29/2027 - $20K - Renewal","Porto","Finchain Consulting LLC","Bryan Chong","Bryan Chong",19992,0,0
+"HashKey Fintech Opportunities Limited  2/28/2027 - $20K - Renewal","Porto","HashKey Fintech Opportunities Limited","Eric Ln","Eric Ln",19992,0,0
+"Lakeside Management  1/23/2026 - $20K - Renewal","Porto","Lakeside Management","Adam Safi","Adam Safi",19992,0,0
+"zte  12/12/2026 - $20K - Renewal","Porto","zte","Salesforce Admin","Salesforce Admin",19992,0,0
+"Arnaud Schenk Individual Account  6/1/2028 - $20K - Renewal","Porto","Arnaud Schenk Individual Account","Chiara Calov","Chiara Calov",19992,0,0
+"Kirk Pasquinelli Inidvidual Account  8/30/2027 - $20K - Renewal","Porto","Kirk Pasquinelli Inidvidual Account","Camille Cordero","Camille Cordero",19992,0,0
+"Thomas Pocock Individual Account  6/1/2028 - $20K - Renewal","Porto","Thomas Pocock Individual Account","Chiara Calov","Chiara Calov",19992,0,0
+"Stephen Kenny (Aztec) Individual Account  10/2/2028 - $20K - Renewal","Porto","Stephen Kenny (Aztec) Individual Account","Chiara Calov","Chiara Calov",19992,0,0
+"Andrew P. Marks & Iris C. Marks Individu  8/30/2027 - $20K - Renewal","Porto","Andrew P. Marks & Iris C. Marks Individual Account","Camille Cordero","Camille Cordero",19992,0,0
+"Anchorage Innovations, LLC  1/7/2026 - $20K - New Business","Porto","Anchorage Innovations, LLC","Salesforce Admin","Lien Lau",19992,0,0
+"Eric M Doebele Revocable Trust  8/30/2027 - $20K - Renewal","Porto","Eric M Doebele Revocable Trust","Camille Cordero","Camille Cordero",19992,0,0
+"Optimism Foundation  1/1/2028 - $20K - Renewal","Porto","Optimism Foundation","Ryan Brown","Ryan Brown",19992,0,0
+"Deep Q Markets  4/22/2028 - $20K - Renewal","Porto","Deep Q Markets","Marcia Blacken","Marcia Blacken",19992,0,0
+"HAASBROEK CAPITAL LLC  2/28/2027 - $15K - Renewal","Porto","HAASBROEK CAPITAL LLC","Dario Pugliano","Dario Pugliano",15300,0,0
+"Proton Management Ltd  9/12/2027 - $300 - Renewal","Porto","Proton Management Ltd","Chris Nabboud","Chris Nabboud",300,0,0
